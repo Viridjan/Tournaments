@@ -132,3 +132,7 @@ On mount, `App.jsx` fetches `?action=elo_cols` then `?action=load&col=NAME` for 
 **New backend endpoint** — Add handler in `apps-script.js` + register in `doGet`/`doPost` → rebuild (embed auto-regenerates) → redeploy → call via `fetch(getSheetsUrl() + "?action=my_action")`.
 
 **New persistent state field** — Add to `init` in `reducer.js` + handle in relevant actions + include in `buildSnap()` in `storage.js` if it should survive reload.
+
+## Scope
+
+Work only inside this repo. Do not read other repos or files outside it unless the user names them. (Supersystem rule, 2026-12-15.)
